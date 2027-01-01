@@ -11,9 +11,9 @@
     "test:watch": "vitest"
   },
   "dependencies": {
-    "@mercuryworkshop/wisp-js": "^0.4.1",
-    "bplist-creator": "^0.1.1",
-    "bplist-parser": "^0.3.2",
+    "@mercuryworkshop/wisp-js": "^0.5.4",
+    "bplist-creator": "^0.7.0",
+    "bplist-parser": "^0.9.0",
     "express": "^4.21.2",
     "plist": "^3.1.0",
     "unbzip2-stream": "^1.4.3",
@@ -23,7 +23,7 @@
   "devDependencies": {
     "@testing-library/jest-dom": "^6.9.1",
     "@testing-library/react": "^16.3.2",
-    "@testing-library/user-event": "^14.6.1",
+    "@testing-library/user-event": "^14.6.15",
     "@types/adm-zip": "^0.6.0",
     "@types/express": "^5.0.0",
     "@types/node": "^22.13.1",
@@ -34,10 +34,10 @@
     "@types/ws": "^8.18.1",
     "@types/yauzl-promise": "^4.0.1",
     "adm-zip": "^0.6.1",
-    "fake-indexeddb": "^6.2.5",
+    "fake-indexeddb": "^6.2.9",
     "jsdom": "^28.0.0",
     "supertest": "^7.2.2",
-    "tsx": "^4.19.2",
+    "tsx": "^4.23.16",
     "typescript": "^5.7.3",
     "vitest": "^4.0.18"
   }
